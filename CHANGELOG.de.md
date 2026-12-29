@@ -6,6 +6,8 @@ Hier stehen alle wichtigen Änderungen. Das Format folgt [Keep a Changelog](http
 
 ## [Unreleased]
 
+## [1.0.1] - 2026-12-29
+
 ### Neu
 
 - Copyright, Lizenz und ein Link zum Quellcode in den Einstellungen
@@ -36,5 +38,6 @@ Erste vollständige Version.
 - Die App aktualisiert sich nach einem Update des Servers selbst
 - Deutsch und Englisch, nach der Sprache des Geräts oder in den Einstellungen gewählt
 
-[Unreleased]: https://github.com/JamDevLab/songjar/compare/v1.0.0...HEAD
+[Unreleased]: https://github.com/JamDevLab/songjar/compare/v1.0.1...HEAD
+[1.0.1]: https://github.com/JamDevLab/songjar/compare/v1.0.0...v1.0.1
 [1.0.0]: https://github.com/JamDevLab/songjar/releases/tag/v1.0.0

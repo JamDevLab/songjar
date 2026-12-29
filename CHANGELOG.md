@@ -6,6 +6,8 @@ All notable changes to this project are documented here. The format follows [Kee
 
 ## [Unreleased]
 
+## [1.0.1] - 2026-12-29
+
 ### Added
 
 - Copyright, license and a link to the source code in the settings
@@ -36,5 +38,6 @@ First complete version.
 - The app updates itself after an update of the server
 - English and German, chosen by the device or in the settings
 
-[Unreleased]: https://github.com/JamDevLab/songjar/compare/v1.0.0...HEAD
+[Unreleased]: https://github.com/JamDevLab/songjar/compare/v1.0.1...HEAD
+[1.0.1]: https://github.com/JamDevLab/songjar/compare/v1.0.0...v1.0.1
 [1.0.0]: https://github.com/JamDevLab/songjar/releases/tag/v1.0.0
