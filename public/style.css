@@ -586,4 +586,6 @@ summary { display: flex; align-items: center; justify-content: space-between; mi
 summary::-webkit-details-marker { display: none; }
 summary::after { content: ""; width: 8px; height: 8px; margin-right: 4px; border: solid; border-width: 2px 2px 0 0; transform: rotate(45deg); }
 [open] > summary::after { transform: rotate(135deg); }
+#about nav { display: flex; flex-wrap: wrap; column-gap: 20px; }
+#about a { color: var(--accent); line-height: 44px; }
 #log { font: 0.8125rem/1.5 ui-monospace, monospace; }

@@ -15,7 +15,7 @@ test("every text has a German translation with the same placeholders", () => {
     scripts: scripts.map((name) => read(`public/${name}`)).join("\n"),
     server: read("server.py") + read("downloads.py"),
     page: page.slice(page.indexOf("<title>")),
-    same: ["Enter", "Esc", "SongJar 1.0.0"],
+    same: ["Enter", "Esc", "SongJar 1.0.0", "© 2026 JamDevLab, AGPL-3.0-or-later"],
   });
 });
 

@@ -6,6 +6,10 @@ All notable changes to this project are documented here. The format follows [Kee
 
 ## [Unreleased]
 
+### Added
+
+- Copyright, license and a link to the source code in the settings
+
 ## [1.0.0] - 2026-12-29
 
 First complete version.

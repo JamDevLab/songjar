@@ -6,6 +6,10 @@ Hier stehen alle wichtigen Änderungen. Das Format folgt [Keep a Changelog](http
 
 ## [Unreleased]
 
+### Neu
+
+- Copyright, Lizenz und ein Link zum Quellcode in den Einstellungen
+
 ## [1.0.0] - 2026-12-29
 
 Erste vollständige Version.
