@@ -14,7 +14,7 @@
 
 </div>
 
-SongJar is a self-hosted music player for people who want to keep their songs instead of streaming them. Your server holds the songs. The app runs in the browser on phones, tablets and computers. It saves the songs on the device and plays them there without a connection, even with the screen locked. On the home screen the app is called "Music".
+SongJar is a simple self-hosted PWA music player for people who want to keep their songs instead of streaming them. Your server holds the songs. The app runs in the browser on phones, tablets and computers. It saves the songs on the device and plays them there without a connection, even with the screen locked. On the home screen the app is called "Music".
 
 <p align="center">
   <img src="docs/screenshots/en/songs.png" alt="Song list with covers and favorites" width="240">

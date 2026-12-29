@@ -13,7 +13,7 @@ import { fileURLToPath } from 'node:url';
 const CONFIG = {
   name: 'SongJar',
   tag: 'Your music, saved on your device',                       // same text as in the README header
-  sub: ['Self-hosted music player as a web app.', 'Plays offline, even on the lock screen.'],  // one or two short lines
+  sub: ['Simple self-hosted PWA music player.', 'Plays offline, even on the lock screen.'],  // one or two short lines
   foot: ['AGPL-3.0', 'Docker', 'PWA'],  // shown after "Open source ·"
   icon: 'public/icon.svg',
   colors: { bg: '#0b1f23', text: '#e9f5f3', accent: '#ffb071', muted: '#a3bcbd', frame: '#2a494e' },
