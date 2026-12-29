@@ -1,0 +1,36 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_call:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0  # v7.1.0
+        with:
+          python-version: "3.15"
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - run: python -m unittest discover tests
+      # Chrome and Node are part of the runner image.
+      - run: node --test --test-timeout=180000 tests/*.test.mjs
+
+  docker:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+      - run: docker build -t songjar:ci .
+      # Without mapped folders it has to start and save, too.
+      - run: |
+          docker run -d --name songjar --read-only --tmpfs /tmp songjar:ci
+          sleep 5
+          docker exec songjar sh -c 'touch /music/check /data/check && wget -qO /dev/null http://127.0.0.1:8420/api/songs'

@@ -1,0 +1,6 @@
+*
+!*.py
+!public/
+!LICENSE
+!THIRD-PARTY-NOTICES.md
+**/__pycache__
